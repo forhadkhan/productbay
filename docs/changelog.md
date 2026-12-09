@@ -4,6 +4,13 @@ All notable changes to ProductBay are documented on this page.
 
 Looking for Pro version changes? See the **[Pro Changelog](./pro-changelog.md)**.
 
+## 1.3.7
+
+* **Updated:** Tested with WordPress 7.2.
+* **Improvement:** On desktop, the "3 options available" line under a variable or grouped product's name now sits on its own line instead of running into the name.
+* **Improvement:** Product names and attribute values in the bulk list popup are now escaped before they are shown, so a name containing markup or an ampersand displays as plain text.
+* **Improvement:** The error messages shoppers can see when an add-to-cart or table request fails are now translatable.
+
 ## 1.3.6
 
 * **Improvement:** Tested with WooCommerce 11.3 and WordPress 7.1; `WC tested up to` is now `11.3`.

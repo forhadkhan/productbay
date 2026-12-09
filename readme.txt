@@ -2,9 +2,9 @@
 Contributors: wpanchorbay, forhadkhan, sankarsan, arifac
 Tags: product table for woocommerce, woocommerce product table, woocommerce product list, product table, product list
 Requires at least: 6.8
-Tested up to: 7.1
+Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 1.3.6
+Stable tag: 1.3.7
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -285,6 +285,13 @@ Use the support forum on this plugin's WordPress.org page. We aim to respond wit
 
 == Changelog ==
 
+= 1.3.7 =
+
+* Updated: Tested with WordPress 7.2.
+* Improvement: On desktop, the "3 options available" line under a variable or grouped product's name now sits on its own line instead of running into the name.
+* Improvement: Product names and attribute values in the bulk list popup are now escaped before they are shown, so a name containing markup or an ampersand displays as plain text.
+* Improvement: The error messages shoppers can see when an add-to-cart or table request fails are now translatable.
+
 = 1.3.6 =
 
 * Improvement: Tested with WooCommerce 11.3 and WordPress 7.1.
@@ -381,6 +388,9 @@ Use the support forum on this plugin's WordPress.org page. We aim to respond wit
 * Initial release of ProductBay.
 
 == Upgrade Notice ==
+
+= 1.3.7 =
+Compatibility update for WordPress 7.2, plus a small product table display fix.
 
 = 1.3.6 =
 Compatibility update for WooCommerce 11.3.
