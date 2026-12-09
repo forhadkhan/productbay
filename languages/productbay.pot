@@ -2,14 +2,14 @@
 # This file is distributed under the GPLv2 or later.
 msgid ""
 msgstr ""
-"Project-Id-Version: ProductBay – High-Performance Product Table for WooCommerce 1.3.6\n"
+"Project-Id-Version: ProductBay – High-Performance Product Table for WooCommerce 1.3.7\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/productbay\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2026-11-15T11:03:44+00:00\n"
+"POT-Creation-Date: 2026-12-09T11:54:49+00:00\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "X-Generator: WP-CLI 2.12.0\n"
 "X-Domain: productbay\n"
@@ -179,7 +179,7 @@ msgstr ""
 #. translators: 1: table title, 2: table status, e.g. "draft"
 #: app/Blocks/ProductTableBlock.php:92
 #: app/Blocks/TabProductTableBlock.php:160
-#: app/Frontend/Shortcode.php:162
+#: app/Frontend/Shortcode.php:197
 #, php-format
 msgid "ProductBay: Table \"%1$s\" is not visible to visitors (status: %2$s). It will appear here once it is published."
 msgstr ""
@@ -308,6 +308,28 @@ msgctxt "table status"
 msgid "pending review"
 msgstr ""
 
+#: app/Frontend/AjaxRenderer.php:92
+#: app/Frontend/AjaxRenderer.php:113
+#: app/Frontend/AjaxRenderer.php:193
+msgid "Invalid nonce"
+msgstr ""
+
+#: app/Frontend/AjaxRenderer.php:96
+msgid "Cart unavailable"
+msgstr ""
+
+#: app/Frontend/AjaxRenderer.php:139
+msgid "Invalid table ID"
+msgstr ""
+
+#: app/Frontend/AjaxRenderer.php:144
+msgid "Table not found"
+msgstr ""
+
+#: app/Frontend/AjaxRenderer.php:149
+msgid "This table is not available for public viewing."
+msgstr ""
+
 #: app/Frontend/AjaxRenderer.php:198
 msgid "No products selected"
 msgstr ""
@@ -358,8 +380,104 @@ msgstr ""
 msgid "Failed to add products to cart."
 msgstr ""
 
+#: app/Frontend/Shortcode.php:51
+msgid "Please select product options first."
+msgstr ""
+
+#: app/Frontend/Shortcode.php:52
+msgid "Please select options for all variable products before adding to cart."
+msgstr ""
+
+#: app/Frontend/Shortcode.php:53
+msgid "Adding..."
+msgstr ""
+
+#: app/Frontend/Shortcode.php:54
+msgid "Added!"
+msgstr ""
+
+#: app/Frontend/Shortcode.php:55
+msgid "Added ✓"
+msgstr ""
+
+#: app/Frontend/Shortcode.php:56
+#: assets/js/admin.js:19
+#: assets/js/admin.js:20
+#: assets/js/admin.js:22
+#: assets/js/admin.js:24
+#: assets/js/admin.js:25
+#: assets/js/admin.js:26
+#: assets/js/admin.js:29
+#: blocks/product-table/index.js:19
+#: blocks/product-table/index.js:20
+#: blocks/tab-product-table/index.js:19
+#: blocks/tab-product-table/index.js:20
+msgid "Error"
+msgstr ""
+
+#: app/Frontend/Shortcode.php:57
+msgid "Error adding product."
+msgstr ""
+
+#: app/Frontend/Shortcode.php:58
+msgid "Error adding products."
+msgstr ""
+
+#: app/Frontend/Shortcode.php:59
+msgid "Error adding to cart"
+msgstr ""
+
+#: app/Frontend/Shortcode.php:60
+msgid "Server error"
+msgstr ""
+
+#: app/Frontend/Shortcode.php:61
+msgid "Some items had issues:"
+msgstr ""
+
+#: app/Frontend/Shortcode.php:62
+#: app/Frontend/TableRenderer.php:318
+#: app/Frontend/TableRenderer.php:2017
+#: assets/js/admin.js:20
+#: blocks/product-table/index.js:20
+#: blocks/tab-product-table/index.js:20
+msgid "Clear"
+msgstr ""
+
+#: app/Frontend/Shortcode.php:63
+msgid "Warning: This will clear all your active selections"
+msgstr ""
+
+#: app/Frontend/Shortcode.php:64
+msgid "Bulk list"
+msgstr ""
+
+#: app/Frontend/Shortcode.php:65
+msgid "Close popup"
+msgstr ""
+
+#: app/Frontend/Shortcode.php:66
+msgid "Remove item"
+msgstr ""
+
+#: app/Frontend/Shortcode.php:67
+msgid "Product #"
+msgstr ""
+
+#: app/Frontend/Shortcode.php:68
+msgid "Total:"
+msgstr ""
+
+#: app/Frontend/Shortcode.php:69
+msgid "Add All to Cart"
+msgstr ""
+
+#: app/Frontend/Shortcode.php:70
+msgid "Default"
+msgstr ""
+
 #. translators: 1: table title, 2: table status, e.g. "draft"
-#: app/Frontend/Shortcode.php:89
+#: app/Frontend/Shortcode.php:124
 #, php-format
 msgid "ProductBay: Previewing \"%1$s\" (status: %2$s). This URL is not accessible to public visitors."
 msgstr ""
@@ -371,14 +489,6 @@ msgstr ""
 
 #: app/Frontend/TableRenderer.php:318
 msgid "Reset all filters to default"
-msgstr ""
-
-#: app/Frontend/TableRenderer.php:318
-#: app/Frontend/TableRenderer.php:2017
-#: assets/js/admin.js:20
-#: blocks/product-table/index.js:20
-#: blocks/tab-product-table/index.js:20
-msgid "Clear"
 msgstr ""
 
 #: app/Frontend/TableRenderer.php:348
@@ -2694,20 +2804,6 @@ msgstr ""
 #: blocks/product-table/index.js:19
 #: blocks/tab-product-table/index.js:19
 msgid "Text copied to clipboard"
-msgstr ""
-
-#: assets/js/admin.js:19
-#: assets/js/admin.js:20
-#: assets/js/admin.js:22
-#: assets/js/admin.js:24
-#: assets/js/admin.js:25
-#: assets/js/admin.js:26
-#: assets/js/admin.js:29
-#: blocks/product-table/index.js:19
-#: blocks/product-table/index.js:20
-#: blocks/tab-product-table/index.js:19
-#: blocks/tab-product-table/index.js:20
-msgid "Error"
 msgstr ""
 
 #: assets/js/admin.js:19
