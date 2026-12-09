@@ -1391,6 +1391,9 @@
                 return;
             }
 
+            // Product names, images and attribute values come from the page, so escape
+            // them before they are written back as HTML.
+            const esc = (v) => $('<div>').text(String(v == null ? '' : v)).html();
             let totalPrice = 0;
             let html = '<div class="productbay-popup-header">';
             html += `<strong>Bulk list <span class="productbay-popup-count">(${this.selectedProducts.size})</span></strong>`;
@@ -1408,12 +1411,12 @@
                 const img = item.img || $row.find('img').first().attr('src') || '';
 
                 html += `<div class="productbay-popup-item" data-id="${id}">`;
-                if (img) html += `<img src="${img}" class="productbay-popup-thumb" />`;
+                if (img) html += `<img src="${esc(img)}" class="productbay-popup-thumb" />`;
                 html += `<div class="productbay-popup-info">`;
-                html += `<div class="productbay-popup-name">${name}</div>`;
+                html += `<div class="productbay-popup-name">${esc(name)}</div>`;
                 if (item.variationId) {
                     const attrs = Object.values(item.attributes || {}).filter(Boolean).join(' / ');
-                    html += `<div class="productbay-popup-variation">${attrs}</div>`;
+                    html += `<div class="productbay-popup-variation">${esc(attrs)}</div>`;
                 }
                 html += `<div class="productbay-popup-pricing">`;
                 html += `${item.quantity} &times; ${formatPrice(item.price)} = <strong>${formatPrice(lineTotal)}</strong>`;
